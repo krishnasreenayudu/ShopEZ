@@ -1,6 +1,5 @@
 # ShopEZ
 A Full-Stack E-Commerce Web Application
-# ShopEZ – E-Commerce Web Application
 
 ShopEZ is a full-stack e-commerce web application designed to provide users with a simple and convenient online shopping experience. It supports product management, user authentication, shopping cart operations, order management, and product reviews.
 
